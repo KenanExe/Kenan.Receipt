@@ -6,6 +6,8 @@ Create receipt PDFs from C# in a few lines. Returns the PDF as `byte[]`.
 
 > Receipts made with this library are for demo and learning purposes. They are not legal documents.
 
+<img width="530" height="885" alt="receipt" src="https://github.com/user-attachments/assets/6b7d0251-5acd-43de-a9ea-819ac7513a16" />
+
 ## Install
 
 ```

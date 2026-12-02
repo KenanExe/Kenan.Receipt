@@ -31,8 +31,8 @@ namespace Kenan.Receipt
         */
         public static string InvoiceNumber { get; set; }
         public static string Date { get; set; }
-        public static string Currency { get; set; } // Make this ISO 4217 format later
-        public static float TaxRate { get; set; }
+        //public static string Currency { get; set; } // Make this ISO 4217 format later
+        //public static float TaxRate { get; set; }
         /*
          * Customer info
         */
